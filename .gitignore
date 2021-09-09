@@ -28,3 +28,5 @@ Carthage
 # SwiftPackageManager
 Packages
 *.xcodeproj
+config.bat
+node_modules
